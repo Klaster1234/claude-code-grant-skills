@@ -10,7 +10,7 @@ Zrodlo: Komunikat NA FRSE z 06.02.2026 + Przewodnik po programie Erasmus+ 2026.
 | Organizacja | Akredytacja | OID | Sektor | Status |
 |------------|-------------|-----|--------|--------|
 | KIS (Klaster Inicjatyw Spolecznych) | KA150-YOU | E10045997 | Youth | Aktywna |
-| NEF (New Europe Foundation) | KA120-ADU* | E10080830 | Adult Ed | Do weryfikacji |
+| NEF (Digital Europe Foundation, pod OID New Europe Foundation) | KA120-ADU* | E10080830 | Adult Ed | Do weryfikacji |
 | ZS (Zielone Slaskie) | KA150-YOU* | Do weryfikacji | Youth | Do weryfikacji |
 
 *Status akredytacji NEF i ZS wymaga potwierdzenia w aktualnym rejestrze NA.

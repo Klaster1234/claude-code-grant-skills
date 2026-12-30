@@ -29,7 +29,8 @@ Zrodlo: ARCHITECTURE.md platformy ErasmusKlaster.org.pl + dane projektowe.
 - **Doswiadczenie:** ~5 projektow w bazie, partner w KA220 D4WI, KA210-SPO T2T, HiM, GYS
 - **Atuty:** Silna baza wolontariuszy, doswiadczenie w projektach sportowych
 
-### 3. NEF — New Europe Foundation (Fundacja Nowa Europa)
+### 3. NEF: Digital Europe Foundation (digiEurope)
+- **Nazwa pod OID, w PIF i we wniosku:** New Europe Foundation, do czasu zmiany w ORS. W opisach, na stronach i w materialach: Digital Europe Foundation
 - **Kraj:** Polska
 - **OID:** E10080830
 - **Typ:** Fundacja (NGO)
